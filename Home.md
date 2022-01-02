@@ -6,7 +6,9 @@ This project exists just to catalog university rocket teams that are able to acc
 Please contribute to the project and add teams. The requirement is that they must be a university-level team and have a fast and easy way to accept donations online.
 
 **Pull Request Review Process**
+
 When reviewing a pull request, I verify the following things: 
+
 * Formatting correct
 * Links work
 * Look at website/social media to verify the organization is student-run, has members, and working on real hardware projects
