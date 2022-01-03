@@ -13,4 +13,5 @@ When reviewing a pull request, I verify the following things:
 * Links work
 * Look at website/social media to verify the organization is student-run, has members, and working on real hardware projects
 * Verification that the donation link works and is able to accept payment
+
 If all these criteria are met I merge the request.
